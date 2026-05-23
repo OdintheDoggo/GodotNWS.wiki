@@ -61,3 +61,32 @@
 | instruction | `String` |
 | response | `String` |
 | capitalHeadline | `String` |
+
+### ObservationPacket
+
+| Variable | Type |
+| --- | --- |
+| station | `String` |
+| timestamp | `String` |
+| rawMessage | `String` |
+| textDescription | `String` |
+| icon | `ImageTexture` |
+| presentWeather | `String` |
+| temperature | `float` |
+| dewpoint | `float` |
+| windDirection | `float` |
+| windSpeed | `float` |
+| windGust | `float` |
+| barometricPressure | `float` |
+| seaLevelPressure | `float` |
+| visibility | `float` |
+| maxTempLast24 | `float` |
+| minTempLast24 | `float` |
+| precipitationLastHour | `float` |
+| precipitationLast3Hours | `float` |
+| precipitationLast6Hours | `float` |
+| relativeHumidity | `float` |
+| windChill | `float` |
+| heatIndex | `float` |
+| cloudLayers | `String` |
+| baseCloudHeight | `float` |
