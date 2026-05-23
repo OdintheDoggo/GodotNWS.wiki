@@ -4,5 +4,11 @@
 
 | Variable | Type |
 | --- | --- |
-| git status | List all new or modified files  |
-| git diff | Show file differences that haven't been staged |
+| number | `int` |
+| name | String |
+| startTime | String |
+| endTime | String |
+| isDay | bool |
+| temperature | float |
+| temperatureUnit | String |
+| precipitationChance | float |
