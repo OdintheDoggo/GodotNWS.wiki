@@ -47,7 +47,7 @@
 | shortForecast | `String` |
 | detailedForecast | `String` |
 
-### HourlyastPeriod
+### HourlyForecastPeriod
 
 | Variable | Type |
 | --- | --- |
