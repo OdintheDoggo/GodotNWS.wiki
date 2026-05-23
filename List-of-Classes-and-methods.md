@@ -12,7 +12,8 @@
 | temperature | `float` |
 | temperatureUnit | `String` |
 | precipitationChance | `float` |
-| precipitationChance | `float` |
-| precipitationChance | `float` |
-| temperatureUnit | `String` |
-| temperatureUnit | `String` |
+| windSpeed | `float` |
+| windDirection | `float` |
+| icon | `ImageTexture` |
+| shortForecast | `String` |
+| detailedForecast | `String` |
