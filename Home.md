@@ -1,3 +1,5 @@
 Welcome to the GodotNWS wiki!
 
-This will outline how to use the GodotNWS plugin.
+Contents:
+* [Getting Started and Fetching Information](https://github.com/OdintheDoggo/GodotNWS/wiki/Getting-Started-and-Fetching-Information)
+* [List of Classes, Signals and Methods](https://github.com/OdintheDoggo/GodotNWS/wiki/List-of-Classes,-Signals-and-Methods)
