@@ -6,6 +6,7 @@
 | `fetch_alerts()` | Fetches active alerts for the area. | `alerts_fetched(alerts: Array[Alert])` |
 | `fetch_current_observations(fetch_icon: bool)` | Fetches current observations for the area. Fetches icon if `fetch_icon` is true. | `observations_fetched(observations: ObservationPacket)` |
 | `fetch_drought_monitor()` | Fetches the drought monitor image. | `drought_fetched(image: ImageTexture))` |
+| `fetch_us_warning_map()` | Fetches the [weather.gov](weather.gov) front page U.S. warning map image. | `us_map_fetched(image: ImageTexture)` |
 | `fetch_forecast(fetch_images: bool)` | Fetches the daily forecast. Additionally fetches images if `fetch_images` is true. | `forecast_fetched(periods: Array[ForecastPeriod])` |
 | `fetch_forecast_chart(index: int)` | Fetches the forecast chart image of a specific index. | `chart_fetched(image_buffer: PackedByteArray)` |
 | `fetch_graphicast(index: int)` | Fetches the graphicast image of a specific index. | `graphicast_fetched(image: ImageTexture, index: int, last_modified: String)` |
@@ -24,8 +25,8 @@
 | `alerts_fetched(alerts: Array[Alert])` | Emitted when alerts are finished fetching. Returns and array of `Alert` objects. |
 | `radar_fetched(image_buffer: PackedByteArray)` | Emitted when the radar GIF is finished fetching. Returns a `PackedByteArray` that can be parsed later. |
 | `chart_fetched(image_buffer: PackedByteArray)` | Emitted when the forecast chart is finished fetching. Returns a `PackedByteArray` that can be parsed later. |
-| `drought_fetched(image: ImageTexture))` | Emitted when the drought monitor image is fetched. |
-
+| `drought_fetched(image: ImageTexture)` | Emitted when the drought monitor image is fetched. |
+| `us_map_fetched(image: ImageTexture)` | Emitted when the warning map image is fetched. |
 # Classes
 
 ### ForecastPeriod
