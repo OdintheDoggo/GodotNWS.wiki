@@ -32,10 +32,11 @@
 
 | Variable | Type |
 | --- | --- |
+| raw | `Dictionary` |
 | number | `int` |
 | name | `String` |
-| startTime | `String` |
-| endTime | `String` |
+| startTime | `Dictionary` |
+| endTime | `Dictionary` |
 | isDay | `bool` |
 | temperature | `float` |
 | temperatureUnit | `String` |
@@ -51,10 +52,11 @@
 
 | Variable | Type |
 | --- | --- |
+| raw | `Dictionary` |
 | number | `int` |
 | name | `String` |
-| startTime | `String` |
-| endTime | `String` |
+| startTime | `Dictionary` |
+| endTime | `Dictionary` |
 | isDay | `bool` |
 | temperature | `float` |
 | temperatureUnit | `String` |
@@ -72,6 +74,7 @@
 
 | Variable | Type |
 | --- | --- |
+| raw | `Dictionary` |
 | station | `String` |
 | timestamp | `String` |
 | rawMessage | `String` |
@@ -102,10 +105,11 @@
 
 | Variable | Type |
 | --- | --- |
-| sent | `String` |
-| effective | `String` |
-| onset | `String` |
-| expires | `String` |
+| raw | `Dictionary` |
+| sent | `Dictionary` |
+| effective | `Dictionary` |
+| onset | `Dictionary` |
+| expires | `Dictionary` |
 | ends | `String` |
 | status | `String` |
 | messageType | `String` |
