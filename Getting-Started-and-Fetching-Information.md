@@ -46,7 +46,9 @@ func FetchAlerts():
 
 It is recommended to use a GIF rendering plugin with this one because some of the following functions return GIFs.
 * To fetch a graphicast, use `Nws.fetch_graphicast(index: int)` where `index` is the specific graphicast number. Wait for `Nws.graphicast_fetched()` for a returned `ImageTexture`.
+* To fetch a list of weather stories, use `Nws.fetch_weather_stories()` and wait for `weather_stories_fetched(stories: Array[WeatherStory])` for an array of [`WeatherStory`](https://github.com/OdintheDoggo/GodotNWS/wiki/List-of-Classes,-Signals-and-Methods#weatherstory) objects.
 * To fetch the current drought monitor, use `Nws.fetch_drought_monitor()` and wait for `Nws.drought_fetched` for the returned `ImageTexture`.
 * To fetch the current radar GIF, use `Nws.fetch_radar_gif(velocity: bool)` where `velocity` is whether to grab the velocity or reflectivity radar image. Wait for `Nws.radar_fetched()` for a returned PackedByteArray that can be parsed into a GIF by another plugin.
 * To fetch a forecast chart, use `Nws.fetch_forecast_chart(index: int)` where `index` is the specific index number of the forecast chart. Wait for `Nws.chart_fetched()` for a returned PackedByteArray that can be parsed into a GIF by another plugin.
 * To fetch the current U.S. warning map, use `Nws.fetch_us_warning_map()` and wait for `Nws.us_map_fetched()` for the returned `ImageTexture`. 
+* To fetch the latest radio broadcast script for the area, use `Nws.fetch_radio_broadcast()` and wait for `radio_broadcast_fetched(Paragraphs: Array[String])` for an array of paragraph strings.
