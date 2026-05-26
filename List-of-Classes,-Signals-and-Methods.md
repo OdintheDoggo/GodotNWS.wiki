@@ -110,7 +110,16 @@
 
 | Variable | Type |
 | --- | --- |
-| --- | --- |
+| startTime | `Dictionary` |
+| endtTime | `Dictionary` |
+| updateTime | `Dictionary` |
+| title | `String` |
+| description | `String` |
+| altText | `String` |
+| priority | `bool` |
+| order | `int` |
+| downloadUrl | `String` |
+| image | `ImageTexture` |
 
 ### Alert
 
