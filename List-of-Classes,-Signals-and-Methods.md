@@ -9,7 +9,7 @@
 | `fetch_us_warning_map()` | Fetches the [weather.gov](weather.gov) front page U.S. warning map image. | `us_map_fetched(image: ImageTexture)` |
 | `fetch_forecast(fetch_images: bool)` | Fetches the daily forecast. Additionally fetches images if `fetch_images` is true. | `forecast_fetched(periods: Array[ForecastPeriod])` |
 | `fetch_forecast_chart(index: int)` | Fetches the forecast chart image of a specific index. | `chart_fetched(image_buffer: PackedByteArray)` |
-| `fetch_graphicast(index: int)` | Fetches the graphicast image of a specific index. | `graphicast_fetched(image: ImageTexture, index: int, last_modified: String)` |
+| `fetch_graphicast(index: int)` (**Depricated. Use `fetch_weather_stories` instead in the future.**) | Fetches the graphicast image of a specific index. | `graphicast_fetched(image: ImageTexture, index: int, last_modified: String)` |
 | `fetch_weather_stories()` | Fetches active weather stories (the same as graphicasts, but this function takes longer to parse) | `weather_stories_fetched(stories: Array[WeatherStory])` |
 | `fetch_hourly_forecast(fetch_images: bool)` | Fetches the hourly forecast. Includes images if `fetch_images` is true. | `hourly_forecast_fetched(periods: Array[HourlyForecastPeriod])` |
 | `fetch_radar_gif(velocity: bool)` | Fetches the area's radar gif. Returns base velocity radar if `velocity` is true, and returns the reflectivity radar GIF otherwise. | `radar_fetched(image_buffer: PackedByteArray)` |
@@ -145,3 +145,5 @@
 | instruction | `String` |
 | response | `String` |
 | capitalHeadline | `String` |
+| replacedBy | `String` |
+| replacedAt | `Dictionary` |
