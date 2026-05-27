@@ -145,5 +145,7 @@
 | instruction | `String` |
 | response | `String` |
 | capitalHeadline | `String` |
+| id | `String` |
+| references | `Dictionary` |
 | replacedBy | `String` |
 | replacedAt | `Dictionary` |
